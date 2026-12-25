@@ -16,7 +16,7 @@ setup(
     url="https://github.com/Alexanders101/SPANet",
     license="BSD-3-Clause",
     install_requires=[
-        'torch>=2.0',
+        'torch>=2.0,<2.16',
         'numpy>=1.24',
         'h5py>=3.9',
         'numba>=0.57',
